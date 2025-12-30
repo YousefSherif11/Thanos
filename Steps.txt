@@ -1,0 +1,31 @@
+                                        (Thanos Project)
+_________________________________________________________________________________________________________________
+
+1) Open the Project(Universe)Folder.
+2) Create Thanos_Project file code and type the code.
+3) Create a Steps text file to write the flow.
+4) Get into the terminal after finishing the code.
+5) pwd :: Printing our Current Working Directory.
+6) ls  :: Printing all the files in the Project(Rock,Paper)Folder.
+
+----------------------------------------------------------------------------------------------------------------
+
+7)   |  git init                          --> Turning the folder into git project.                     |
+8)   |  git status                        --> To know the files and if the files are commited or not.  |  
+9)   |  git add --all                     --> Gathering the files to be ready (StandBy).               |
+10)  |  git commit -m message             --> The gathered files save them by  a commited message.     |
+
+----------------------------------------------------------------------------------------------------------------
+
+11) Create a new repository in Github.
+12) Get the link of the repository.        
+                           (https://github.com/YousefSherif11/Thanos)
+
+----------------------------------------------------------------------------------------------------------------
+
+13)  |  git remote add origin repo.link   --> Search for this link online and get me it to work on.    |   
+14)  |  git remote -v                     --> To check if the link is woring or not.                   |
+15)  |  git branch -M main                --> To change the branch name from master to main.           |
+16)  |  git push -u origin main           --> To upload the commited files on Github.                  |     
+
+_________________________________________________________________________________________________________________     
